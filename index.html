@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人数字名片 | 个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #409eff, #66b1ff);
+            color: white;
+            border-radius: 16px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            margin-bottom: 24px;
+        }
+        .card h2 {
+            color: #409eff;
+            margin-bottom: 16px;
+            border-left: 4px solid #409eff;
+            padding-left: 12px;
+        }
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 10px;
+        }
+        .skill-tag {
+            background: #e8f3ff;
+            color: #409eff;
+            padding: 6px 16px;
+            border-radius: 20px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>个人主页</h1>
+            <p>数字名片 · 个人成长记录</p >
+        </header>
+
+        <div class="card">
+            <h2>个人简介</h2>
+            <p><strong>姓名：</strong>郭亚恒</p >
+            <p><strong>年级：</strong>25级</p >
+            <p><strong>专业：</strong>汽车智能技术</p >
+            <p><strong>简介：</strong>在校专注智能网联汽车、车载AI技术学习，熟练掌握汽车电控基础、辅助驾驶系统原理，喜欢结合AI工具完成项目开发，持续关注自动驾驶行业发展。</p >
+        </div>
+
+        <div class="card">
+            <h2>个人技能与兴趣</h2>
+            <p>专业技能：</p >
+            <div class="skill-list">
+                <span class="skill-tag">汽车电控检测</span>
+                <span class="skill-tag">智能驾驶基础</span>
+                <span class="skill-tag">HTML网页开发</span>
+                <span class="skill-tag">AI工具代码生成</span>
+                <span class="skill-tag">车载传感器认知</span>
+            </div>
+            <p style="margin-top:16px;">兴趣方向：车载大模型应用、L2级辅助驾驶技术、无代码AI建站、汽车行业新技术调研。</p >
+        </div>
+
+        <div class="card">
+            <h2>学习规划</h2>
+            <p>后续将深入学习计算机视觉在车载感知的应用、车机交互大模型，结合实训项目积累工程经验，熟练使用AI辅助完成开发、文档撰写、网页制作等工作。</p >
+        </div>
+
+        <footer>
+            <p>本网站由AI辅助生成 | 个人数字名片站点</p >
+        </footer>
+    </div>
+</body>
+</html>
